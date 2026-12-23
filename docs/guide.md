@@ -1533,22 +1533,21 @@ The acceptance test (`tests/embedder/test_minilm_clustering.py`) verifies the co
 
 **134 tools reachable via the central dispatcher** (`agent/tools/__init__.py:handle()`). The dispatcher routes through TWO maps:
 
-- `_HANDLERS` (106 entries) — tools registered via module-level `TOOLS:` lists. Loaded eagerly at import time for the intelligence + stage layers.
+- `_HANDLERS` (107 entries) — tools registered via module-level `TOOLS:` lists. The intelligence layer loads at import time. The stage layer loads on first use.
 - `_BRAIN_TOOL_NAMES` (27 entries) — tools registered via `BrainAgent` SDK subclasses (`__init_subclass__` auto-registration in `agent/brain/_sdk.py`). Loaded lazily on first call when `BRAIN_ENABLED=true` to break import cycles.
 
-Sum: 106 + 27 = 133. Verify the live count with:
+Sum: 107 + 27 = 134. Verify the live count with:
 ```python
-from agent.tools import _HANDLERS, _BRAIN_TOOL_NAMES, _ensure_brain
-_ensure_brain()  # forces lazy brain registration
-print(len(_HANDLERS) + len(_BRAIN_TOOL_NAMES))
+import agent
+print(agent.tool_count())  # (107, 27, 134): handlers, brain, total
 ```
 
 | Layer | Count | Dispatch | Highlights |
 |-------|-------|----------|------------|
-| **Intelligence** (`agent/tools/`) | 84 | TOOLS list → `_HANDLERS` | Workflow parsing, model search (CivitAI + HF + 31k nodes), delta patching, graph surgery, canvas bridge, UI→API parsing, execution profiling, auto-wire, provisioning, execution, NIM lifecycle, model swap, **zero-LLM recipes** |
+| **Intelligence** (`agent/tools/`) | 85 | TOOLS list → `_HANDLERS` | Workflow parsing, model search (CivitAI + HF + 31k nodes), delta patching, graph surgery, canvas bridge, UI→API parsing, execution profiling, auto-wire, provisioning, execution, NIM lifecycle, model swap, **zero-LLM recipes** |
 | **Stage** (`agent/stage/`) | 22 | TOOLS list → `_HANDLERS` | USD cognitive state, LIVRPS composition, predictive experiments, scene composition |
 | **Brain** (`agent/brain/`) | 27 | BrainAgent SDK → `_BRAIN_TOOL_NAMES` | Vision analysis, goal planning, pattern memory, GPU optimization, artistic intent capture, iteration tracking |
-| **Total** | **133** | | |
+| **Total** | **134** | | |
 
 ### Workflow Lifecycle
 
