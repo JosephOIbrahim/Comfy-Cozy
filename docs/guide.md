@@ -11,7 +11,7 @@ The complete reference. The README is the short version.
 </p>
 
 <p>
-  <strong>Patent Pending</strong> &nbsp;|&nbsp; <a href="../LICENSE">MIT License</a> &nbsp;|&nbsp; <a href="https://github.com/JosephOIbrahim/Harlo/blob/main/PATENTS.md">Patent Details</a>
+  <strong>Patent Pending</strong> &nbsp;|&nbsp; <a href="../LICENSE">MIT License</a> &nbsp;|&nbsp; <a href="https://github.com/JosephOIbrahim/Harlo/blob/master/PATENTS.md">Patent Details</a>
 </p>
 
 ## Comfy Cozy
@@ -1763,7 +1763,7 @@ A separate Pro tier with additional offerings is planned. Details when it's read
 
 Aspects of this architecture -- including deterministic state-evolution, LIVRPS non-destructive composition, predictive experiment pipelines, and the cognitive experience loop -- are the subject of pending US provisional patent applications filed by Joseph O. Ibrahim.
 
-This project shares structural patterns with [Harlo](https://github.com/JosephOIbrahim/Harlo), a USD-native cognitive architecture for persistent AI memory. See Harlo's [PATENTS.md](https://github.com/JosephOIbrahim/Harlo/blob/main/PATENTS.md) for patent details and grant terms.
+This project shares structural patterns with [Harlo](https://github.com/JosephOIbrahim/Harlo), a USD-native cognitive architecture for persistent AI memory. See Harlo's [PATENTS.md](https://github.com/JosephOIbrahim/Harlo/blob/master/PATENTS.md) for patent details and grant terms.
 
 For questions about patent licensing, commercial licensing, or enterprise arrangements:
 **Joseph O. Ibrahim** -- jomar.ibrahim@gmail.com

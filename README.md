@@ -186,7 +186,7 @@ Look for **Comfy Cozy** in the left sidebar.
 |:---|:---|
 | **Something is off and you're not sure what** | Run `comfy-cozy doctor` for five quick checks |
 | **It can't reach ComfyUI** | Start ComfyUI. It looks at `127.0.0.1:8188` |
-| **It can't find your models** | Set `COMFYUI_DATABASE` in `~/.comfy-cozy/.env` |
+| **It can't find your models** | Set `COMFYUI_DATABASE` in `~/.comfy-cozy/.env`. If you work from a clone that has its own `.env`, change it there, because that one wins |
 | **A render failed or was slow** | Run `comfy-cozy diagnose --last`. No key needed |
 | **No sidebar** | Check that both links exist, then restart ComfyUI |
 
@@ -208,4 +208,4 @@ Look for **Comfy Cozy** in the left sidebar.
 
 ### License and patents
 
-**[MIT](LICENSE). Patent pending.** Parts of the design are covered by pending US provisional applications. See the [patent details](https://github.com/JosephOIbrahim/Harlo/blob/main/PATENTS.md) and the [notice in the guide](docs/guide.md#license--patents).
+**[MIT](LICENSE). Patent pending.** Parts of the design are covered by pending US provisional applications. The filings are listed in [Harlo's patent page](https://github.com/JosephOIbrahim/Harlo/blob/master/PATENTS.md). See also the [notice in the guide](docs/guide.md#license--patents).
